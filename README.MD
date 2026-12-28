@@ -239,9 +239,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/12: Unzip/even-faster.7bh">Time 📋</a></td>
-    <td width=167>commonnickname<br>n05ucc4u</td>
-    <td width=92>19</td>
-    <td width=117>3.152s</td>
+    <td width=167>senegrom</td>
+    <td width=92>43</td>
+    <td width=117>2.992s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/12: Unzip/size.7bh">Size</a></td>
@@ -630,6 +630,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <td width=117>~69.172s</td>
   </tr>
   <tr>
+    <td width=190>⚡<a href="Solutions/26: Budget Brigade 2/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>139</td>
+    <td width=117>~59.97s</td>
+  </tr>
+  <tr>
     <td width=190>✍🏻<a href="Solutions/26: Budget Brigade 2/Budget.7bh">Size</a></td>
     <td width=167>n05ucc4u</td>
     <td width=92>7</td>
@@ -706,9 +712,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/30: Fill the Floor/bloat.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>218</td>
-    <td width=117>81.92s</td>
+    <td width=167>senegrom</td>
+    <td width=92>193</td>
+    <td width=117>63.408s</td>
   </tr>
   <tr>
     <td width=190>✍🏻⚡<a href="Solutions/30: Fill the Floor/swtc.7bh">Swtc</a></td>
@@ -1108,16 +1114,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th></th> <th>Author(s)</th> <th>Size [11]</th> <th>Time [53s]</th>
   </tr>
   <tr>
-    <td width=190>✍🏻<a href="Solutions/43: Multiplication Table/drm.7bh">Size +50%🍀</a></td>
-    <td width=167>dmr</td>
-    <td width=92>8</td>
-    <td width=117>~890.5s</td>
-  </tr>
-  <tr>
     <td width=190>✍🏻<a href="Solutions/43: Multiplication Table/size.7bh">Size</a></td>
-    <td width=167>Farzher<br>motlin</td>
-    <td width=92>9</td>
-    <td width=117>~446.75s</td>
+    <td width=167>senegrom</td>
+    <td width=92>7</td>
+    <td width=117>~635.761s</td>
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/43: Multiplication Table/speed.7bh">Time</a></td>
@@ -1158,9 +1158,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/44: Unique Fashion Party/unique.7bh">Size</a></td>
-    <td width=167>dmr</td>
-    <td width=92>5</td>
-    <td width=117>10.256s</td>
+    <td width=167>senegrom</td>
+    <td width=92>4</td>
+    <td width=117>11.056s</td>
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/44: Unique Fashion Party/time.7bh">Time</a></td>
@@ -1315,9 +1315,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/52: The Mode Code/speed.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>213</td>
-    <td width=117>33s</td>
+    <td width=167>senegrom<br>commonnickname</td>
+    <td width=92>222</td>
+    <td width=117>~29.828s</td>
   </tr>
   <tr>
     <td width=190>🥇🥇<a href="Solutions/52: The Mode Code/code.7bh">Both Challenges</a></td>
@@ -1364,12 +1364,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th></th> <th>Author(s)</th> <th>Size [26]</th> <th>Time [90s]</th>
   </tr>
   <tr>
-    <td width=190>⚡<a href="Solutions/54: Terrain Leveler/be.7bh">Time 📋</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>101</td>
-    <td width=117>42.896s</td>
-  </tr>
-  <tr>
     <td width=190>⚡<a href="Solutions/54: Terrain Leveler/53.7bh">Time +50%🍀</a></td>
     <td width=167>commonnickname</td>
     <td width=92>37</td>
@@ -1383,9 +1377,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/54: Terrain Leveler/speed.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>86</td>
-    <td width=117>46.912s</td>
+    <td width=167>senegrom</td>
+    <td width=92>232</td>
+    <td width=117>~39.798s</td>
   </tr>
   <tr>
     <td width=190>✍🏻⚡<a href="Solutions/54: Terrain Leveler/swiss.7bh">Swtc</a></td>
@@ -1551,9 +1545,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/60: Understaffed Sorting/noop.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>145</td>
-    <td width=117>~58s</td>
+    <td width=167>senegrom</td>
+    <td width=92>201</td>
+    <td width=117>~46.827s</td>
   </tr>
   <tr>
     <td width=190>🥇🥇<a href="Solutions/60: Understaffed Sorting/autobalance.7bh">Both Challenges</a></td>
@@ -1830,16 +1824,16 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th>Author</th> <th>Solutions</th>
   </tr>
   <tr>
-      <td>commonnickname</td>
-      <td>46</td>
+      <td>motlin</td>
+      <td>42</td>
   </tr>
   <tr>
-      <td>motlin</td>
-      <td>43</td>
+      <td>commonnickname</td>
+      <td>41</td>
   </tr>
   <tr>
       <td>n05ucc4u</td>
-      <td>38</td>
+      <td>37</td>
   </tr>
   <tr>
       <td>hingston</td>
@@ -1851,7 +1845,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
       <td>dmr</td>
-      <td>19</td>
+      <td>17</td>
   </tr>
   <tr>
       <td>landfillbaby</td>
@@ -1859,6 +1853,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
       <td>main-gi</td>
+      <td>9</td>
+  </tr>
+  <tr>
+      <td>senegrom</td>
       <td>9</td>
   </tr>
   <tr>
@@ -1942,10 +1940,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
       <td>1</td>
   </tr>
   <tr>
-      <td>Farzher</td>
-      <td>1</td>
-  </tr>
-  <tr>
       <td>fox</td>
       <td>1</td>
   </tr>
@@ -1971,10 +1965,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
       <td>SDP_Ragequit</td>
-      <td>1</td>
-  </tr>
-  <tr>
-      <td>senegrom</td>
       <td>1</td>
   </tr>
   <tr>

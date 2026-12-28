@@ -1,20 +1,20 @@
 -- 7 Billion Humans (2235) --
 -- 43: Multiplication Table --
--- author: Farzher
--- author: motlin
--- contributor: abfipes
--- success: 100/100
--- times: 455 458 426 448
+-- author: senegrom
+-- success: 1000/1000
+-- times: 578.81 649.754 675.28 618.489 628.718 619.484 614.986 620.615 643.985 644.603 616.486 649.389 647.698 662.299 613.799 630.379 703.089 637.272 637.552 683.981 618.042 655.949 643.695 622.82 619.651 623.899 606.873 668.993 598.527 603.337 629.496 670.3 636.954 644.634 598.636 638.407 648.029 636.473 639.747 649.307
 
 a:
 step n,s
-if mem1 == 0:
-	mem1 = nearest datacube
-endif
-if c == 0 and mem1 != 0:
+if n == nothing and
+ c == 0 or
+ mem1 == 0 and
+ s == datacube and
+ n != 0 or
+ c < n:
 	pickup c
-	mem2 = calc mem1 + n
-	write mem2
+	write mem1
 	drop
+	mem1 = calc n - c
 endif
 jump a
