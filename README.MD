@@ -520,14 +520,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   <tr>
     <td width=190>⚡<a href="Solutions/22: Number Royale/speed.7bh">Time</a></td>
     <td width=167>abfipes<br>martinez8859</td>
-    <td width=92>20</td>
-    <td width=117>~6.598s</td>
+    <td width=92>21</td>
+    <td width=117>~5.926s</td>
   </tr>
   <tr>
     <td width=190>⚡✍🏻<a href="Solutions/22: Number Royale/Royale.7bh">Twcs</a></td>
     <td width=167>hingston</td>
     <td width=92>6</td>
-    <td width=117>~9.567s</td>
+    <td width=117>~8.221s</td>
   </tr>
 </table>
 
@@ -949,8 +949,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   <tr>
     <td width=190>⚡<a href="Solutions/38: Seek and Destroy 3/fast.7bh">Time</a></td>
     <td width=167>abfipes<br>commonnickname</td>
-    <td width=92>139</td>
-    <td width=117>~10.485s</td>
+    <td width=92>137</td>
+    <td width=117>~10.208s</td>
   </tr>
   <tr>
     <td width=190>✍🏻⚡<a href="Solutions/38: Seek and Destroy 3/swtc.7bh">Swtc</a></td>

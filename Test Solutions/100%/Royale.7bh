@@ -1,0 +1,16 @@
+-- 7 Billion Humans (2235) --
+-- 22: Number Royale --
+
+pickup s
+a:
+if myitem < sw or
+ myitem < w or
+ myitem < e or
+ myitem < se or
+ myitem < s:
+	b:
+	step s
+	jump b
+endif
+step e
+jump a

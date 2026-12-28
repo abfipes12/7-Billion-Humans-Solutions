@@ -35,13 +35,12 @@ variable times will be annotated using the format ```~arithmetic_average``` (e.g
 ## Category Requirements & Success Rates
 
 ### 99% Category
-Best Time & Best Time within Size Challenge<br>
-- On deterministic levels, zero failures are strictly required (100% success rate).<br>
-- On non-deterministic levels, solutions are still expected to pass effectively 100% of the time due to their rapid execution (they won't fali due to slow execution).
 
-Best Size & Best Size within Speed Challenge
+Requires a ≥99% success rate (across at least 1,000 attempts if it would be hard to defend otherwise)
 
-- Size-optimized solutions may run slowly and can trigger level's timeout limit. Because of these, a ≥99% success rate across 1,000 attempts is required for such solutions.
+You can check the 100% directory for solutioutions that shall always succeed
+
+remember that Size-optimized solutions may run slowly and can trigger level's timeout limit.
 
 ### 50% Category
 Requires a ≥50% success rate.

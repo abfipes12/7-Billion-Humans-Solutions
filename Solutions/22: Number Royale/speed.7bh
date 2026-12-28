@@ -2,11 +2,13 @@
 -- 22: Number Royale --
 -- author: abfipes
 -- author: martinez8859
--- times: 6.577 6.664 6.460 6.508 6.707 6.588 6.684
+-- times: 5.892 5.777 5.728 6.184 6.124 5.852
+-- notes: abfipes12: "myitem < 63" gives 99.015% success-rate instead of 100%
 
 pickup s
 if myitem < w or
- myitem < e:
+ myitem < e or
+ myitem < 63:
 	step s
 	step s
 endif
@@ -25,6 +27,7 @@ if myitem < w or
  myitem < se or
  myitem < e:
 	step sw
+	step s
 	step s
 endif
 step se

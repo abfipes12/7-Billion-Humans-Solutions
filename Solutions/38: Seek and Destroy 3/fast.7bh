@@ -3,42 +3,44 @@
 -- author: abfipes
 -- author: commonnickname
 -- contributor: motlin
--- times: 10.367 10.808 10.269 10.479 10.403 10.236 10.628 10.525 10.605 10.534
+-- times: 9.940 9.822 10.304 10.162 10.106 10.333 10.360 10.568 10.353 10.132
 -- success: 250/250
--- notes: abfipes: getting success rate fixes slowed the solution a little; it is still not 100%, sadly.
 
 mem1 = nearest datacube
 mem2 = nearest worker
 mem3 = nearest wall
 step n
+if mem1 == 0:
+	pickup n
+	jump a
+endif
 mem4 = nearest wall
 step n
 if mem3 != mem4:
 	mem3 = nearest wall
 	if mem3 != mem4:
-		step ne
-		step nw
-		step ne
-		step nw
 		step n
-		step ne
-		step nw
-		step se
-		pickup nw
-		pickup nw
+		step n
+		step n
+		step n
+		step n
+		step e
+		step w
+		pickup c
+		pickup c
+		pickup n
 		step s
 		step s
 		step s
 		step s
-		step s
-		step se
-		end
+		step mem1
 	endif
 endif
 step n
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
+		a:
 		jump b
 	endif
 	mem1 = nearest datacube
@@ -95,11 +97,11 @@ if n <= mem1:
 		g:
 		jump h
 	endif
-	mem3 = nearest worker
-	if myitem > mem3:
+	step s
+else:
+	if mem1 > 32:
 		jump i
 	endif
-else:
 	step mem1
 	mem3 = nearest worker
 	if mem1 >= mem2 or
@@ -107,13 +109,9 @@ else:
 		pickup c
 		i:
 		jump j
+	else:
+		pickup c
 	endif
-	pickup c
-endif
-if myitem > 32:
-	step n,ne,e
-	step n,ne,e
-	step n,ne,e
 endif
 mem4 = nearest worker
 if mem2 < myitem or
@@ -122,7 +120,7 @@ if mem2 < myitem or
 	j:
 	jump k
 endif
-step sw
+step w
 mem1 = nearest worker
 if mem2 < myitem or
  mem4 < myitem or
@@ -131,8 +129,8 @@ if mem2 < myitem or
 	k:
 	jump l
 endif
-step w
-mem3 = nearest worker
+step sw
+mem1 = nearest worker
 if mem2 < myitem or
  mem4 < myitem or
  mem1 < myitem or
@@ -148,7 +146,7 @@ if mem2 < myitem or
  mem1 < myitem:
 	m:
 	n:
-	step n,ne,e
+	step ne
 	o:
 	jump n
 endif

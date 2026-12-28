@@ -1,0 +1,40 @@
+-- 7 Billion Humans (2235) --
+-- 22: Number Royale --
+-- author: abfipes
+-- author: martinez8859
+-- times: 6.577 6.664 6.460 6.508 6.707 6.588 6.684
+
+pickup s
+if myitem < w or
+ myitem < e:
+	step s
+	step s
+endif
+step s
+step w
+step w
+step w
+step w
+step w
+step w
+step w
+step w
+if myitem < w or
+ myitem < sw or
+ myitem < s or
+ myitem < se or
+ myitem < e:
+	step sw
+	step s
+	step s
+endif
+step se
+a:
+if myitem < nw or
+ myitem < n or
+ myitem < ne or
+ myitem < w or
+ myitem < e:
+	step s
+endif
+jump a
