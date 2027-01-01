@@ -1,8 +1,8 @@
 -- 7 Billion Humans (2214M) --
 -- 64: Binary Counter --
 -- author: commonnickname
+-- author: senegrom
 -- contributor: motlin
--- contributor: senegrom
 -- time: 8.976
 
 mem4 = set se

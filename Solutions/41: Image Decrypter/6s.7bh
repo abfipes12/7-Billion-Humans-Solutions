@@ -1,9 +1,9 @@
 -- 7 Billion Humans (2059) --
 -- 41: Image Decrypter --
 -- author: commonnickname
+-- author: senegrom
 -- contributor: abfipes
 -- contributor: motlin
--- contributor: senegrom
 -- time: 6.960
 
 mem4 = nearest datacube
