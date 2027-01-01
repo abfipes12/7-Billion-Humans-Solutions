@@ -1,13 +1,14 @@
--- 7 Billion Humans (2231) --
+-- 7 Billion Humans (2235) --
 -- 53: 100 Cubes on the Floor --
 -- author: Mrdoogey
--- time: 509.696
+-- contributor: senegrom
+-- time: 459.008
 
 a:
 mem1 = calc mem1 + 1
-mem2 = calc nw + 10
+mem2 = calc 10 + nw
 if mem1 == mem2 and
- nw != 0 or
+ mem1 > 10 or
  w == nothing or
  n == wall:
 	pickup w

@@ -1,0 +1,64 @@
+-- 7 Billion Humans (2235) --
+-- 24: Budget Brigade 1 --
+-- author: senegrom
+-- author: n05ucc4u
+-- time: 41.872
+
+if w == hole:
+	b:
+	takefrom s
+	a:
+	if myitem == something:
+		jump a
+	endif
+	jump b
+endif
+if e == worker:
+	e:
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	if myitem == myitem:
+	endif
+	c:
+	takefrom w
+	if myitem == nothing:
+		jump c
+	endif
+	d:
+	if myitem == something:
+		jump d
+	endif
+	jump e
+endif
+g:
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+if myitem == myitem:
+endif
+f:
+takefrom w
+if myitem == nothing:
+	jump f
+endif
+giveto s
+jump g

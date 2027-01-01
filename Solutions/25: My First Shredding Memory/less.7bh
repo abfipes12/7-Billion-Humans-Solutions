@@ -1,43 +1,177 @@
 -- 7 Billion Humans (2235) --
 -- 25: My First Shredding Memory --
--- author: n05ucc4u
--- author: commonnickname
--- contributor: abfipes
--- time: 129.776
+-- author: senegrom
+-- success: 1000/1000
+-- times: 128.964 128.896 128.896 128.896 128.896 128.896 128.896 129.033 128.896 128.896 128.896 128.929 128.896 128.896 128.896 128.896 128.964 128.896 128.964 128.896 128.896 128.896 128.929 128.896 128.896 128.896 128.929 128.896 128.964 128.929 128.896 128.896 128.964 128.896 128.896 128.896 128.896 128.896 128.896 128.964
 
 mem1 = nearest shredder
 mem3 = nearest worker
 pickup sw
-if myitem != datacube:
+if myitem == datacube:
+	giveto mem1
 	mem4 = nearest worker
+	mem2 = nearest datacube
+	if mem3 == mem4:
+		pickup mem2
+		mem3 = nearest datacube
+		giveto mem1
+		pickup mem3
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		mem3 = nearest datacube
+		giveto mem1
+		pickup mem3
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		a:
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		b:
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		giveto mem1
+		end
+	endif
+	pickup mem2
+	mem4 = nearest worker
+	giveto mem1
 	if mem3 == mem4:
 		mem2 = nearest datacube
 		pickup mem2
 		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		giveto mem1
+		mem2 = nearest datacube
+		pickup mem2
+		mem3 = nearest datacube
+		giveto mem1
+		pickup mem3
+		mem3 = nearest datacube
+		giveto mem1
+		pickup mem3
+		mem3 = nearest datacube
+		giveto mem1
+		pickup mem3
+		jump a
 	endif
-else:
+	mem3 = nearest datacube
+	pickup mem3
+	mem3 = nearest datacube
 	giveto mem1
+	pickup mem3
+	mem3 = nearest datacube
+	mem2 = nearest worker
+	giveto mem1
+	mem3 = nearest datacube
+	pickup mem3
+	giveto mem1
+	mem2 = nearest datacube
+	pickup mem2
+	mem4 = nearest datacube
+	giveto mem1
+	pickup mem4
+	mem4 = nearest datacube
+	giveto mem1
+	pickup mem4
+	giveto mem1
+	mem2 = nearest datacube
+	pickup mem2
+	mem4 = nearest datacube
+	giveto mem1
+	pickup mem4
+	giveto mem1
+	mem2 = nearest datacube
+	pickup mem2
+	giveto mem1
+	mem2 = nearest datacube
+	pickup mem2
+	mem3 = nearest datacube
+	giveto mem1
+	pickup mem3
+	giveto mem1
+	end
 endif
-a:
+mem4 = nearest worker
 mem2 = nearest datacube
-pickup mem2
-giveto mem1
-mem2 = nearest datacube
-pickup mem2
-giveto mem1
-mem2 = nearest datacube
-pickup mem2
-giveto mem1
-mem2 = nearest datacube
-pickup mem2
-giveto mem1
-mem2 = nearest datacube
-pickup mem2
-giveto mem1
-mem2 = nearest datacube
-pickup mem2
-giveto mem1
-if mem3 != wall:
-	mem3 = nearest wall
-	jump a
+if mem3 != mem4:
+	pickup mem2
+	giveto mem1
+	mem2 = nearest datacube
+	pickup mem2
+	giveto mem1
+	mem2 = nearest datacube
+	pickup mem2
+	giveto mem1
+	mem2 = nearest datacube
+	pickup mem2
+	mem3 = nearest datacube
+	giveto mem1
+	pickup mem3
+	mem3 = nearest datacube
+	giveto mem1
+	pickup mem3
+	mem3 = nearest datacube
+	giveto mem1
+	pickup mem3
+	mem3 = nearest datacube
+	giveto mem1
+	pickup mem3
+	mem3 = nearest datacube
+	giveto mem1
+	pickup mem3
+	mem4 = nearest datacube
+	mem3 = nearest datacube
+	giveto mem1
+	pickup mem3
+	jump b
 endif
+pickup mem2
+giveto mem1
+mem2 = nearest datacube
+pickup mem2
+pickup mem3
+mem3 = nearest datacube
+giveto mem1
+pickup mem3
+mem3 = nearest datacube
+pickup mem3
+mem3 = nearest datacube
+giveto mem1
+pickup mem3
+mem3 = nearest datacube
+giveto mem1
+mem3 = nearest datacube
+d:
+pickup mem3
+mem3 = nearest datacube
+giveto mem1
+pickup mem3
+mem3 = nearest datacube
+giveto mem1
+jump d

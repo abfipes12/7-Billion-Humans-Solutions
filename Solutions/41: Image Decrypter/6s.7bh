@@ -3,12 +3,12 @@
 -- author: commonnickname
 -- contributor: abfipes
 -- contributor: motlin
--- time: 6.96
+-- contributor: senegrom
+-- time: 6.960
 
 mem4 = nearest datacube
 step w
 step w
-mem3 = nearest datacube
 pickup e
 if myitem == 9:
 	if mem4 == 12:
@@ -18,15 +18,14 @@ if myitem == 9:
 	jump b
 endif
 if myitem == 11:
-	if mem3 == 6:
+	if nw == worker:
 		step nw
 	else:
 		step s
 	endif
-	jump c
 endif
-if myitem == 7:
-	c:
+if myitem == 7 or
+ myitem == 11:
 	jump d
 endif
 if myitem == 6 or
@@ -41,7 +40,7 @@ if myitem == 6 or
 endif
 if myitem != 5:
 	if myitem == 4:
-		if mem3 == 4:
+		if s == nothing:
 			step nw
 			f:
 			jump h

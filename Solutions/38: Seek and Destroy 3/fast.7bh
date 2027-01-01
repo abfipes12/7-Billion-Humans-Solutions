@@ -1,82 +1,88 @@
 -- 7 Billion Humans (2235) --
 -- 38: Seek and Destroy 3 --
+-- author: senegrom
 -- author: abfipes
 -- author: commonnickname
--- contributor: motlin
--- times: 9.940 9.822 10.304 10.162 10.106 10.333 10.360 10.568 10.353 10.132
--- success: 250/250
+-- success: 9914/10000
+-- times: 10.045 9.792 9.818 10.056 9.795 9.51 9.928 9.645 9.741 9.942 9.956 9.917 9.818 9.965 9.772 10.055 9.881 9.756 9.901 9.949 10.15 9.946 9.887 9.973 10.091 10.033 9.861 10.089 9.955 10.001 10.054 9.83 9.875 9.698 9.86 9.931 9.905 9.9 9.908 10.1
 
 mem1 = nearest datacube
 mem2 = nearest worker
 mem3 = nearest wall
 step n
-if mem1 == 0:
-	pickup n
-	jump a
-endif
 mem4 = nearest wall
 step n
 if mem3 != mem4:
 	mem3 = nearest wall
 	if mem3 != mem4:
-		step n
-		step n
-		step n
-		step n
-		step n
+		step se
 		step e
-		step w
-		pickup c
-		pickup c
-		pickup n
-		step s
-		step s
-		step s
-		step s
-		step mem1
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step e
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		step n
+		mem4 = nearest datacube
+		if mem4 < mem1:
+			mem1 = nearest datacube
+		endif
+		jump a
 	endif
+	step n
+	step n
+	jump b
 endif
+step n
+mem1 = nearest datacube
 step n
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
-		a:
-		jump b
-	endif
-	mem1 = nearest datacube
-endif
-step n
-mem4 = nearest datacube
-if mem4 <= mem1:
-	if mem4 == 0:
-		b:
-		jump c
-	endif
-	mem1 = nearest datacube
-endif
-step n
-mem4 = nearest datacube
-if mem4 <= mem1:
-	if mem4 == 0:
-		c:
+		f:
+		g:
+		h:
+		i:
+		pickup mem4
 		jump d
 	endif
+	b:
 	mem1 = nearest datacube
 endif
 step n
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
-		d:
-		jump e
-	endif
-	mem1 = nearest datacube
-endif
-step n
-mem4 = nearest datacube
-if mem4 <= mem1:
-	if mem4 == 0:
-		e:
 		jump f
 	endif
 	mem1 = nearest datacube
@@ -85,134 +91,207 @@ step n
 mem4 = nearest datacube
 if mem4 <= mem1:
 	if mem4 == 0:
-		f:
-		pickup c
 		jump g
+	endif
+	mem1 = nearest datacube
+endif
+step n
+mem4 = nearest datacube
+if mem4 <= mem1:
+	if mem4 == 0:
+		jump h
+	endif
+	mem1 = nearest datacube
+endif
+step n
+mem4 = nearest datacube
+if mem4 <= mem1:
+	if mem4 == 0:
+		jump i
 	endif
 	mem1 = nearest datacube
 endif
 if n <= mem1:
 	pickup n
 	if myitem == 0:
-		g:
-		jump h
+		jump j
 	endif
-	step s
+	if myitem > 32:
+		jump k
+	endif
+	mem3 = nearest worker
 else:
+	a:
 	if mem1 > 32:
-		jump i
+		jump l
 	endif
 	step mem1
 	mem3 = nearest worker
 	if mem1 >= mem2 or
 	 mem1 >= mem3:
 		pickup c
-		i:
-		jump j
-	else:
-		pickup c
+		jump m
 	endif
+	pickup c
 endif
 mem4 = nearest worker
 if mem2 < myitem or
  mem3 < myitem or
  mem4 < myitem:
-	j:
-	jump k
-endif
-step w
-mem1 = nearest worker
-if mem2 < myitem or
- mem4 < myitem or
- mem3 < myitem or
- mem1 < myitem:
-	k:
-	jump l
+	jump o
 endif
 step sw
 mem1 = nearest worker
-if mem2 < myitem or
- mem4 < myitem or
- mem1 < myitem or
- mem3 < myitem:
-	l:
-	jump m
-endif
-step w
-mem3 = nearest worker
-if mem2 < myitem or
- mem4 < myitem or
- mem3 < myitem or
- mem1 < myitem:
-	m:
-	n:
-	step ne
-	o:
-	jump n
-endif
-mem1 = nearest shredder
-step mem1
-mem3 = nearest worker
-if mem3 < myitem or
+if mem1 < myitem or
  mem2 < myitem or
+ mem3 < myitem or
  mem4 < myitem:
-	p:
-	jump o
-endif
-if mem3 >= 0:
-else:
-	h:
-	jump q
-endif
-step e
-mem3 = nearest worker
-if mem3 < myitem:
-	r:
 	jump p
 endif
-if mem3 >= 0:
-else:
-	q:
-	jump s
-endif
-step s
+step sw
 mem3 = nearest worker
-if mem3 < myitem:
-	t:
+if mem1 < myitem or
+ mem2 < myitem or
+ mem3 < myitem or
+ mem4 < myitem:
+	jump q
+endif
+step w
+mem4 = nearest worker
+if mem1 < myitem or
+ mem2 < myitem or
+ mem3 < myitem or
+ mem4 < myitem:
 	jump r
 endif
-if mem3 >= 0:
-else:
-	s:
-	jump u
-endif
-step ne
-mem3 = nearest worker
-if mem3 < myitem:
-	v:
-	jump t
-endif
-if mem3 >= 0:
-else:
-	u:
-	jump w
-endif
+mem1 = nearest wall
 step w
+step sw
+mem3 = nearest wall
+if mem1 == mem3:
+	if myitem > 2:
+		step n
+		mem1 = nearest worker
+		if mem1 < myitem or
+		 mem2 < myitem or
+		 mem4 < myitem:
+			jump t
+		endif
+		if n < myitem or
+		 ne < myitem or
+		 e < myitem or
+		 se < myitem or
+		 s < myitem:
+			jump u
+		endif
+		mem1 = nearest worker
+		if mem1 < myitem or
+		 mem2 < myitem or
+		 mem4 < myitem:
+			jump v
+		endif
+		step s
+		mem1 = nearest worker
+		bg:
+		if mem1 < myitem or
+		 mem2 < myitem or
+		 mem4 < myitem:
+			jump x
+		endif
+	endif
+	mem1 = nearest worker
+	mem3 = nearest worker
+	step w
+	mem1 = nearest worker
+	if mem1 < myitem or
+	 mem2 < myitem or
+	 mem3 < myitem or
+	 mem4 < myitem:
+		jump y
+	endif
+	step sw
+	mem3 = nearest worker
+	if mem1 < myitem or
+	 mem2 < myitem or
+	 mem3 < myitem or
+	 mem4 < myitem:
+		jump z
+	endif
+	mem1 = nearest shredder
+	step mem1
+	mem3 = nearest worker
+	if mem3 < myitem or
+	 mem2 < myitem or
+	 mem4 < myitem:
+		k:
+		l:
+		m:
+		o:
+		p:
+		q:
+		r:
+		t:
+		u:
+		v:
+		x:
+		y:
+		z:
+		ba:
+		bb:
+		bc:
+		bd:
+		be:
+		bf:
+		step ne
+		jump ba
+	endif
+	d:
+	j:
+	mem2 = nearest shredder
+	giveto mem2
+	end
+endif
+mem1 = nearest worker
 mem3 = nearest worker
-if mem3 < myitem:
-	x:
-	jump v
+if mem1 < myitem or
+ mem2 < myitem or
+ mem4 < myitem:
+	jump bb
 endif
-if mem3 >= 0:
-else:
-	w:
-	jump y
-endif
+mem1 = nearest wall
 step w
-mem3 = nearest worker
-if mem3 < myitem:
-	jump x
+step sw
+mem3 = nearest wall
+if mem1 == mem3 and
+ myitem > 2:
+	step n
+	mem1 = nearest worker
+	if mem1 < myitem or
+	 mem2 < myitem or
+	 mem4 < myitem:
+		jump bc
+	endif
+	if n < myitem or
+	 ne < myitem or
+	 e < myitem or
+	 se < myitem or
+	 s < myitem:
+		jump bd
+	endif
+	mem1 = nearest worker
+	if mem1 < myitem or
+	 mem2 < myitem or
+	 mem4 < myitem:
+		jump be
+	endif
+	step s
+	mem1 = nearest worker
+	if mem1 < myitem or
+	 mem2 < myitem or
+	 mem4 < myitem:
+		jump bf
+	endif
 endif
-y:
-mem2 = nearest shredder
-giveto mem2
+mem1 = nearest worker
+mem3 = nearest worker
+jump bg

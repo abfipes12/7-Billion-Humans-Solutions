@@ -1,0 +1,10 @@
+-- 7 Billion Humans (2235) --
+-- 14: Intro to Shredding --
+-- author: hingston
+-- contributor: senegrom
+-- time: 3.088
+
+step s
+step s
+pickup sw,n,c,s
+giveto s

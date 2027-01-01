@@ -1,30 +1,31 @@
--- 7 Billion Humans (2214M) --
+-- 7 Billion Humans (2235) --
 -- 52: The Mode Code --
 -- author: dmr
--- times: 280 282
+-- contributor: senegrom
+-- success: 1000/1000
+-- times: 237.796 237.807 238.296 240.729 239.601 240.298 239.129 237.242 239.26 238.573 238.66 238.318 239.629 238.332 239.377 240.102 238.436 239.242 239.523 238.301 238.986 239.091 237.962 238.994 239.395 239.446 238.172 239.873 239.338 237.912 238.678 240.075 237.819 239.671 237.967 238.979 239.233 240.513 240.612 239.937
 
 mem1 = nearest datacube
-a:
+b:
 if c == nothing or
- s == wall and
- w == worker or
- n == wall:
-	mem3 = calc mem3 + 1
-	pickup mem1
-	write mem4
-	drop
-endif
-step w
-if w == wall or
- w == hole:
-	step ne
-	b:
-	if e != nothing:
+ s == wall:
+	step n
+	a:
+	if e == datacube:
 		step e
-		jump b
+		jump a
+	endif
+	if w == worker and
+	 c == nothing or
+	 n == wall:
+		pickup mem1
+		write mem4
+		drop
+		mem3 = calc mem3 + 1
 	endif
 endif
 if c == mem3:
 	mem4 = calc mem4 + 1
 endif
-jump a
+step w
+jump b

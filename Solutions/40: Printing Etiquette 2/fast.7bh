@@ -1,142 +1,183 @@
 -- 7 Billion Humans (2235) --
 -- 40: Printing Etiquette 2 --
--- author: commonnickname
 -- author: senegrom
--- contributor: abfipes
--- contributor: motlin
--- time: 36.672
+-- time: 28.896
 
-mem1 = nearest printer
-takefrom mem1
-step w
-step w
-write 1
-if nw == nothing:
-	step nw
-	drop
-	step ne
-	step e
-	takefrom mem1
-	step e
-	write 2
-	drop
-	takefrom mem1
-	step e
-	step e
-	write 3
-	step ne
-	drop
-	takefrom mem1
-	step n
-	step n
-	step n
-	write 4
-	drop
-	takefrom mem1
-	step sw
-	step sw
-	jump a
-endif
-step n
-if c == nothing:
-	drop
-	step ne
-	takefrom mem1
-	step w
-	step w
-	write 2
-	step w
-	drop
-	takefrom mem1
-	step w
-	step nw
-	step n
-	write 3
-	drop
-	takefrom mem1
-	step e
-	step e
-	write 4
-	drop
-	takefrom mem1
-	step nw
-	step n
-	a:
-	jump b
-endif
-step e
-if c == nothing:
-	drop
-	step e
-	takefrom mem1
-	step sw
-	write 2
-	drop
-	step nw
-	pickup ne
-	step sw
-	drop
-	takefrom mem1
-	step w
-	step n
-	step n
-	step n
-	write 3
-	drop
-	takefrom mem1
-	step ne
-	step e
-	write 4
-	drop
-	takefrom mem1
-	step w
-	step w
-	b:
-	jump c
-endif
-step ne
-if c == nothing:
-	drop
-	takefrom mem1
-	step se
-	write 2
-	step sw
-	drop
-	takefrom mem1
-	step e
-	step e
-	step e
-	write 3
-	drop
-	takefrom mem1
-	step nw
-	write 4
-	drop
-	step e
-	takefrom mem1
-	step w
-	c:
-	jump d
-endif
-step e
-drop
-takefrom mem1
-step e
+mem2 = nearest wall
+mem3 = nearest worker
 step s
-write 2
-drop
-step ne
-takefrom mem1
-step w
-step sw
-write 3
-drop
-takefrom mem1
-step ne
-write 4
-drop
-step w
-takefrom mem1
-d:
-write 5
+mem4 = nearest wall
+mem1 = nearest worker
+if mem2 == mem4:
+	step s
+	mem2 = nearest wall
+	if mem2 != mem4:
+		step se
+		step se
+		step ne
+		mem1 = set ne
+		mem3 = set 1
+		mem3 = set 1
+		mem3 = set 1
+		mem1 = nearest printer
+		step se
+		step ne
+		takefrom mem1
+		step e
+		write 1
+		step nw
+		drop
+		takefrom mem1
+		step ne
+		write 2
+		step ne
+		drop
+		step s
+		takefrom mem1
+		mem3 = set 1
+		mem3 = set 1
+		mem3 = set 1
+		mem3 = set 1
+		mem3 = set 1
+		step e
+		step s
+		write 3
+		step s
+		drop
+		takefrom mem1
+		step ne
+		write 4
+		step se
+		step se
+		drop
+		takefrom mem1
+	else:
+		step nw
+		step nw
+		step se
+		mem1 = nearest printer
+		takefrom mem1
+		step e
+		step w
+		step sw
+		write 1
+		drop
+		takefrom mem1
+		step nw
+		write 2
+		drop
+		step e
+		step se
+		takefrom mem1
+		step e
+		step e
+		write 3
+		drop
+		takefrom mem1
+		step ne
+		write 4
+		drop
+		step e
+		takefrom mem1
+		step e
+	endif
+	write 5
+	step s
+else:
+	if mem3 != mem1:
+		mem1 = nearest printer
+		takefrom mem1
+		step se
+		step ne
+		write 1
+		step ne
+		drop
+		takefrom mem1
+		step e
+		write 2
+		step ne
+		drop
+		takefrom mem1
+		step e
+		step se
+		write 3
+		step ne
+		drop
+		takefrom mem1
+		step e
+		step nw
+		write 4
+		step n
+		drop
+		takefrom mem1
+		step w
+		write 5
+	else:
+		mem1 = nearest printer
+		takefrom mem1
+		mem4 = nearest worker
+		if mem3 == mem4:
+			step e
+			step se
+			step se
+			write 1
+			drop
+			takefrom mem1
+			step e
+			step se
+			write 2
+			drop
+			takefrom mem1
+			step n
+			write 3
+			step n
+			step ne
+			drop
+			step s
+			step s
+			step s
+			takefrom mem1
+			step e
+			write 4
+			step s
+			step n
+			drop
+			takefrom mem1
+			mem1 = set mem2
+			step sw
+			write 5
+			step w
+		else:
+			step w
+			step ne
+			step nw
+			write 1
+			drop
+			takefrom mem1
+			step n
+			step ne
+			write 2
+			drop
+			step se
+			takefrom mem1
+			step e
+			step s
+			write 3
+			step se
+			drop
+			step se
+			takefrom mem1
+			step sw
+			write 4
+			step se
+			drop
+			step e
+			takefrom mem1
+			step e
+			step ne
+			write 5
+			step ne
+		endif
+	endif
+endif
 drop

@@ -1,11 +1,12 @@
 -- 7 Billion Humans (2235) --
 -- 12: Unzip --
 -- author: abfipes
--- success: 200/200
--- times: 118 157
+-- contributor: senegrom
+-- success: 9924/10000
+-- times: 109.587 104.347 89.457 100.877 115.05 98.451 110.803 115.538 106.561 125.209 127.316 103.599 114.502 110.346 100.104 108.801 108.602 103.684 105.869 102.879 112.495 88.271 131.887 103.95 125.166 110.602 101.406 108.022 125.032 115.627 102.74 98.955 105.013 113.757 134.696 103.396 127.139 107.134 106.009 113.683
 
 a:
-step n,s
+step nw,s,e
 if ne == datacube or
  se == datacube or
  e == wall and
@@ -13,7 +14,7 @@ if ne == datacube or
  sw != datacube and
  nw != wall and
  w != 0:
-	pickup n,s
+	pickup n,s,e
 	drop
 endif
 jump a
