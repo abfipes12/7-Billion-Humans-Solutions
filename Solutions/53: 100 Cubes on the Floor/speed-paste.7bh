@@ -1,0 +1,210 @@
+-- 7 Billion Humans (2235) --
+-- 53: 100 Cubes on the Floor --
+-- author: senegrom
+-- time: 23.984
+
+mem1 = set w,sw,n,s
+if mem1 == wall and
+ mem1 != datacube:
+	mem1 = set 90
+	mem2 = set 91
+	mem3 = set 92
+	mem4 = set 93
+	a:
+	step w
+	step w
+	step w
+else:
+	if mem1 == nothing:
+		mem1 = set nw,e
+		if mem1 == worker:
+			mem1 = set 72
+			mem2 = set 73
+			mem3 = set 74
+			mem4 = set 75
+		endif
+		if mem1 == nothing:
+			mem1 = set 66
+			mem2 = set 67
+			mem3 = set 68
+			mem4 = set 69
+		endif
+		if mem1 == wall:
+			mem2 = set e
+			mem1 = set 1
+			mem2 = set 2
+			mem3 = set 3
+			mem4 = set 4
+			jump a
+		endif
+		step w
+	else:
+		if mem1 == worker and
+		 mem1 == wall:
+			mem1 = set 20
+			mem2 = set 21
+			mem3 = set 22
+			mem4 = set 23
+		endif
+		if mem1 == wall:
+			mem1 = set 40
+			mem2 = set 41
+			mem3 = set 42
+			mem4 = set 43
+		endif
+		if mem1 == worker and
+		 mem1 == datacube:
+			mem1 = set 30
+			mem2 = set 31
+			mem3 = set 32
+			mem4 = set 33
+		endif
+		if mem1 == datacube:
+			mem1 = set 10
+			mem2 = set 11
+			mem3 = set 12
+			mem4 = set 13
+		endif
+		if mem1 == worker:
+			step w
+			if mem1 == 0:
+				mem1 = set 50
+				mem2 = set 51
+				mem3 = set 52
+				mem4 = set 53
+			endif
+			if mem1 == worker:
+				step w
+				mem1 = set 60
+				mem2 = set 61
+				mem3 = set 62
+				mem4 = set 63
+			endif
+		endif
+	endif
+endif
+b:
+pickup w
+write mem1
+drop
+step w
+pickup w
+write mem2
+drop
+step w
+pickup w
+write mem3
+drop
+step w
+pickup w
+write mem4
+drop
+step w
+if mem1 < 90:
+	if mem1 < 80:
+		if mem1 < 66:
+			if mem1 < 60:
+				if mem1 == 5:
+					mem1 = set 9
+				endif
+				if mem1 == 1:
+					mem1 = set 5
+					mem2 = set 6
+					mem3 = set 7
+					mem4 = set 8
+				endif
+				if mem1 == 14:
+					mem1 = set 18
+					mem2 = set 19
+				endif
+				if mem1 == 10:
+					mem1 = set 14
+					mem2 = set 15
+					mem3 = set 16
+					mem4 = set 17
+				endif
+				if mem1 == 24:
+					mem1 = set 28
+					mem2 = set 29
+				endif
+				if mem1 == 20:
+					mem1 = set 24
+					mem2 = set 25
+					mem3 = set 26
+					mem4 = set 27
+				endif
+				if mem1 == 34:
+					mem1 = set 38
+					mem2 = set 39
+				endif
+				if mem1 == 30:
+					mem1 = set 34
+					mem2 = set 35
+					mem3 = set 36
+					mem4 = set 37
+				endif
+				if mem1 == 44:
+					mem1 = set 48
+					mem2 = set 49
+				endif
+				if mem1 == 40:
+					mem1 = set 44
+					mem2 = set 45
+					mem3 = set 46
+					mem4 = set 47
+				endif
+				if mem1 == 54:
+					mem1 = set 58
+					mem2 = set 59
+				endif
+				if mem1 == 50:
+					mem1 = set 54
+					mem2 = set 55
+					mem3 = set 56
+					mem4 = set 57
+				endif
+			else:
+				mem1 = set 80
+				mem2 = set 81
+				mem3 = set 82
+				mem4 = set 83
+			endif
+		else:
+			if mem1 < 72:
+				mem1 = set 84
+				mem2 = set 85
+				mem3 = set 86
+				mem4 = set 87
+			else:
+				mem1 = set 88
+				mem2 = set 89
+				mem3 = set 76
+				mem4 = set 77
+			endif
+		endif
+	else:
+		if mem1 == 80:
+			mem1 = set 64
+			mem2 = set 65
+		endif
+		if mem1 == 84:
+			mem1 = set 70
+			mem2 = set 71
+		endif
+		if mem1 == 88:
+			mem1 = set 78
+			mem2 = set 79
+		endif
+	endif
+else:
+	if mem1 < 94:
+		mem1 = set 94
+		mem2 = set 95
+		mem3 = set 96
+		mem4 = set 97
+	else:
+		mem1 = set 98
+		mem2 = set 99
+	endif
+endif
+jump b

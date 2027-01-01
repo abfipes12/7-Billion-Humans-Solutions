@@ -1,44 +1,87 @@
 -- 7 Billion Humans (2235) --
 -- 54: Terrain Leveler --
+-- author: senegrom
 -- author: commonnickname
--- success: 64/120
--- times: 22 27
+-- success: 5602/10000
+-- times: 21.189 23.22 23.327 24.563 19.056 21.738 22.663 19.703 23.306 20.667 19.713 22.678 22.724 22.511 22.189 21.049 27.196 23.874 22.633 23.876 21.567 22.168 23.807 21.464 22.653 18.161 20.438 22.869 22.521 19.727 24.027
 
-step s
-step s
-step n
-step n
-step n
-pickup n
-write 3
+mem2 = set 3
+mem1 = set ne
+if mem1 == worker:
+	step n
+	step n
+	if mem1 >= 0:
+	else:
+		step n
+		mem3 = set 1
+	endif
+	pickup n
+	if myitem > 6 or mem1 > 6:
+		mem2 = set 10
+	endif
+else:
+	step n
+	pickup n
+	if myitem > 6:
+		mem2 = set 10
+	else:
+		if nw > 6 or ne > 6 or w > 6 or e > 6:
+			mem2 = set 10
+		endif
+	endif
+endif
+write mem2
 drop
 step n
 pickup n
-write 3
+if myitem > 6 and mem2 == 3:
+	mem2 = set 10
+	write mem2
+	drop
+	pickup s
+	write mem2
+	step s
+	drop
+	step n
+	jump a
+endif
+write mem2
 drop
-step n
-pickup n
-write 3
-drop
-step n
-pickup n
-write 3
-drop
-step n
-pickup n
-write 3
-drop
-step n
-pickup n
-write 3
-drop
-step n
-pickup n
-write 3
-write 2
 a:
+step n
+pickup n
+write mem2
+drop
+step n
+pickup n
+write mem2
+drop
+step n
+pickup n
+write mem2
+drop
+step n
+pickup n
+write mem2
+drop
+step n
+pickup n
+if mem3 == 1 and myitem > 4:
+	mem3 = set 2
+endif
+write mem2
+if mem3 == 2:
+	end
+endif
+if mem2 == 3:
+	mem2 = set 2
+else:
+	end
+endif
+write mem2
+b:
 drop
 pickup s
-write 2
+write mem2
 step s
-jump a
+jump b

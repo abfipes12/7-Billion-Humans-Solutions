@@ -1,256 +1,256 @@
 -- 7 Billion Humans (2235) --
 -- 26: Budget Brigade 2 --
 -- author: senegrom
--- times: 59.935 60.037 59.91 59.867 59.945 59.913 59.933 60.081 60.01 59.999 59.971 59.981 60.014 59.917 59.939 60.099 59.939 60 60.051 59.889 59.969 59.982 59.997 60.008 59.976 59.882 59.986 59.965 59.931 59.941 59.964 59.962 59.994 59.958 59.999 60.045 59.955 59.98 59.894 59.988
+-- success: 1000/1000
+-- times: 58.788 58.817 58.83 58.851 58.815 58.863 58.88 58.913 58.806 58.926 58.829 58.819 58.801 58.791 58.787 58.833 58.774 58.796 58.938 58.856 58.852 58.824 58.813 58.861 58.844 58.917 58.823 58.856 58.862 58.81 58.773 58.757 58.8 58.803 58.872 58.796 58.815 58.842 58.78 58.833
 
 if s == printer:
-takefrom s
-a:
-if myitem == nothing:
-takefrom s
-endif
-jump a
+	takefrom s
+	a:
+	if myitem == nothing:
+		takefrom s
+	endif
+	jump a
 endif
 if n == worker:
-if nw == worker:
-giveto n
-h:
-takefrom s
-if myitem > 49:
-giveto ne
-i:
-takefrom s
-if myitem > 49:
-giveto ne
-b:
-takefrom s
-if myitem > 49:
-giveto ne
-jump b
+	if nw == worker:
+		giveto n
+		f:
+		i:
+		takefrom s
+		if myitem > 49:
+			giveto ne
+			takefrom s
+			if myitem > 49:
+				jump b
+			endif
+			d:
+			if myitem == something:
+				jump d
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			jump f
+		endif
+		j:
+		giveto nw
+		takefrom s
+		if myitem > 49:
+			b:
+			g:
+			giveto ne
+			takefrom s
+			if myitem > 49:
+				jump g
+			endif
+			h:
+			if myitem == something:
+				jump h
+			endif
+			jump i
+		endif
+		jump j
+	endif
+	jump k
+	l:
+	if myitem == nothing:
+		takefrom s
+		if myitem == something:
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		k:
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+	endif
+	jump l
 endif
-c:
-if myitem == something:
-jump c
-endif
-jump d
-endif
-e:
-if myitem == something:
-jump e
-endif
-jump f
-endif
-g:
-if myitem == something:
-jump g
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-f:
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-d:
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-takefrom s
-if myitem > 49:
-giveto ne
-jump h
-endif
-if myitem == something:
-giveto nw
-endif
-j:
-takefrom s
-if myitem > 49:
-giveto ne
-jump i
-endif
-giveto nw
-jump j
-else:
-jump k
-n:
-takefrom s
-if myitem == nothing:
-jump l
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-l:
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-k:
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-m:
-if myitem == something:
-jump m
-endif
-jump n
-endif
-else:
 if se == worker:
-q:
-if myitem == nothing:
-takefrom se
-if myitem > 49:
-giveto e
+	m:
+	if myitem == nothing:
+		takefrom se
+		if myitem == nothing:
+			takefrom n
+			takefrom n
+		endif
+	endif
+	jump m
 endif
-if myitem == something:
-giveto w
-takefrom n
-jump o
-endif
-takefrom n
-jump p
-endif
-giveto w
-p:
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-o:
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-if myitem == myitem:
-endif
-jump q
-endif
-if sw != shredder and
- se != shredder:
-if s != shredder:
-r:
-if myitem == nothing:
-jump r
-endif
-if myitem > 49:
-s:
-if myitem == something:
-giveto e
-endif
-jump s
-endif
-t:
-if myitem == something:
-giveto w
-endif
-jump t
-endif
-u:
-takefrom w,e
-if myitem == something:
-giveto s
-endif
-jump u
-endif
+if s != worker and
+ sw != worker:
+	if s == shredder:
+		if w == worker:
+			takefrom n
+			if myitem == myitem:
+			endif
+		endif
+		giveto n
+		giveto n
+		jump o
+		r:
+		takefrom w,e
+		if myitem == nothing:
+			jump p
+		endif
+		q:
+		giveto s
+		takefrom w,e
+		if myitem == something:
+			jump q
+		endif
+		if w == worker:
+			o:
+			p:
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		if myitem == myitem:
+		endif
+		jump r
+	endif
+	if sw == shredder:
+		takefrom n
+		takefrom n
+		jump t
+	endif
+	if se == shredder:
+		takefrom n
+		jump u
+	endif
+	giveto n
+	jump v
+	x:
+	takefrom e
+	if myitem == nothing:
+		takefrom w
+		if myitem == nothing:
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			t:
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			v:
+			bc:
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			jump x
+		endif
+		y:
+		if myitem == nothing:
+			takefrom w
+			if myitem == myitem:
+			endif
+			bb:
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			u:
+			if myitem == myitem:
+			endif
+			if myitem == myitem:
+			endif
+			jump y
+		endif
+		z:
+		ba:
+		if myitem == something:
+			jump z
+		endif
+		takefrom w
+		if myitem == something:
+			jump ba
+		endif
+		takefrom n
+		jump bb
+	endif
+	bd:
+	if myitem == nothing:
+		takefrom e
+		if myitem == nothing:
+			takefrom n
+			jump bc
+		endif
+	endif
+	jump bd
 endif

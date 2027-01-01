@@ -233,14 +233,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/12: Unzip/very-small.7bh">Size 📋</a></td>
-    <td width=167>abfipes</td>
+    <td width=167>abfipes<br>senegrom</td>
     <td width=92>5</td>
-    <td width=117>~137.5s</td>
+    <td width=117>~109.914s</td>
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/12: Unzip/even-faster.7bh">Time 📋</a></td>
     <td width=167>senegrom</td>
-    <td width=92>43</td>
+    <td width=92>36</td>
     <td width=117>2.992s</td>
   </tr>
   <tr>
@@ -286,6 +286,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
 <table>
   <tr>
     <th></th> <th>Author(s)</th> <th>Size [4]</th> <th>Time [3s]</th>
+  </tr>
+  <tr>
+    <td width=190>✍🏻<a href="Solutions/14: Intro to Shredding/size-paste.7bh">Size 📋</a></td>
+    <td width=167>hingston<br>senegrom</td>
+    <td width=92>4</td>
+    <td width=117>3.088s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/14: Intro to Shredding/1.7bh">Size</a></td>
@@ -342,6 +348,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
 <table>
   <tr>
     <th></th> <th>Author(s)</th> <th>Size [8]</th> <th>Time [9s]</th>
+  </tr>
+  <tr>
+    <td width=190>✍🏻<a href="Solutions/16: Little Exterminator 2/size-paste.7bh">Size 📋</a></td>
+    <td width=167>AlexMBrennan<br>n05ucc4u<br>senegrom</td>
+    <td width=92>6</td>
+    <td width=117>24.784s</td>
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/16: Little Exterminator 2/idk.7bh">Time 📋</a></td>
@@ -482,9 +494,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/21: Big Data/speed.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>90</td>
-    <td width=117>~19.363s</td>
+    <td width=167>senegrom</td>
+    <td width=92>136</td>
+    <td width=117>~18.027s</td>
   </tr>
   <tr>
     <td width=190>🥇🥇<a href="Solutions/21: Big Data/landfill.7bh">Both Challenges</a></td>
@@ -519,9 +531,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/22: Number Royale/speed.7bh">Time</a></td>
-    <td width=167>abfipes<br>martinez8859</td>
-    <td width=92>21</td>
-    <td width=117>~5.926s</td>
+    <td width=167>senegrom</td>
+    <td width=92>135</td>
+    <td width=117>~4.269s</td>
   </tr>
   <tr>
     <td width=190>⚡✍🏻<a href="Solutions/22: Number Royale/Royale.7bh">Twcs</a></td>
@@ -557,9 +569,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/24: Budget Brigade 1/smaller.7bh">Size 📋</a></td>
-    <td width=167>n05ucc4u</td>
+    <td width=167>n05ucc4u<br>senegrom</td>
     <td width=92>5</td>
-    <td width=117>70.784s</td>
+    <td width=117>67.616s</td>
   </tr>
   <tr>
     <td width=190>⚡✍🏻<a href="Solutions/24: Budget Brigade 1/not-balanced.7bh">Twcs 📋</a></td>
@@ -578,6 +590,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <td width=167>n05ucc4u</td>
     <td width=92>43</td>
     <td width=117>41.584s</td>
+  </tr>
+  <tr>
+    <td width=190>✍🏻⚡<a href="Solutions/24: Budget Brigade 1/swtc.7bh">Swtc</a></td>
+    <td width=167>senegrom<br>n05ucc4u</td>
+    <td width=92>31</td>
+    <td width=117>41.872s</td>
   </tr>
   <tr>
     <td width=190>⚡✍🏻<a href="Solutions/24: Budget Brigade 1/balanced.7bh">Twcs</a></td>
@@ -600,9 +618,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/25: My First Shredding Memory/less.7bh">Time</a></td>
-    <td width=167>n05ucc4u<br>commonnickname</td>
-    <td width=92>32</td>
-    <td width=117>129.776s</td>
+    <td width=167>senegrom</td>
+    <td width=92>164</td>
+    <td width=117>~128.913s</td>
   </tr>
   <tr>
     <td width=190>✍🏻⚡<a href="Solutions/25: My First Shredding Memory/swtc.7bh">Swtc</a></td>
@@ -632,8 +650,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   <tr>
     <td width=190>⚡<a href="Solutions/26: Budget Brigade 2/speed-paste.7bh">Time 📋</a></td>
     <td width=167>senegrom</td>
-    <td width=92>139</td>
-    <td width=117>~59.97s</td>
+    <td width=92>140</td>
+    <td width=117>~58.831s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/26: Budget Brigade 2/Budget.7bh">Size</a></td>
@@ -680,6 +698,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th></th> <th>Author(s)</th> <th>Size [5]</th> <th>Time [61s]</th>
   </tr>
   <tr>
+    <td width=190>⚡<a href="Solutions/29: Biometric Access/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>251</td>
+    <td width=117>48.912s</td>
+  </tr>
+  <tr>
     <td width=190>✍🏻<a href="Solutions/29: Biometric Access/size.7bh">Size</a></td>
     <td width=167>hingston</td>
     <td width=92>5</td>
@@ -713,8 +737,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   <tr>
     <td width=190>⚡<a href="Solutions/30: Fill the Floor/bloat.7bh">Time</a></td>
     <td width=167>senegrom</td>
-    <td width=92>193</td>
-    <td width=117>63.408s</td>
+    <td width=92>116</td>
+    <td width=117>62.976s</td>
   </tr>
   <tr>
     <td width=190>✍🏻⚡<a href="Solutions/30: Fill the Floor/swtc.7bh">Swtc</a></td>
@@ -810,6 +834,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th></th> <th>Author(s)</th> <th>Size [8]</th> <th>Time [3s]</th>
   </tr>
   <tr>
+    <td width=190>✍🏻<a href="Solutions/33: Data Backup Day/size-paste.7bh">Size 📋</a></td>
+    <td width=167>$uppenbaer<br>main-gi<br>senegrom</td>
+    <td width=92>7</td>
+    <td width=117>~13.284s</td>
+  </tr>
+  <tr>
     <td width=190>✍🏻<a href="Solutions/33: Data Backup Day/smart.7bh">Size</a></td>
     <td width=167>$uppenbaer<br>main-gi</td>
     <td width=92>7</td>
@@ -879,6 +909,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th></th> <th>Author(s)</th> <th>Size [10]</th> <th>Time [145s]</th>
   </tr>
   <tr>
+    <td width=190>⚡<a href="Solutions/36: Seek and Destroy 2/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>207</td>
+    <td width=117>~33.715s</td>
+  </tr>
+  <tr>
     <td width=190>✍🏻<a href="Solutions/36: Seek and Destroy 2/smol.7bh">Size</a></td>
     <td width=167>main-gi</td>
     <td width=92>8</td>
@@ -902,6 +938,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
 <table>
   <tr>
     <th></th> <th>Author(s)</th> <th>Size [13]</th> <th>Time [32s]</th>
+  </tr>
+  <tr>
+    <td width=190>⚡<a href="Solutions/37: Dangerous Spreadsheeting/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom<br>commonnickname</td>
+    <td width=92>239</td>
+    <td width=117>~8.929s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/37: Dangerous Spreadsheeting/size.7bh">Size</a></td>
@@ -936,9 +978,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/38: Seek and Destroy 3/67.7bh">Time +50%🍀</a></td>
-    <td width=167>abfipes<br>commonnickname</td>
-    <td width=92>122</td>
-    <td width=117>~6.5s</td>
+    <td width=167>senegrom<br>abfipes<br>commonnickname</td>
+    <td width=92>83</td>
+    <td width=117>~5.717s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/38: Seek and Destroy 3/not always.7bh">Size</a></td>
@@ -948,9 +990,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/38: Seek and Destroy 3/fast.7bh">Time</a></td>
-    <td width=167>abfipes<br>commonnickname</td>
-    <td width=92>137</td>
-    <td width=117>~10.208s</td>
+    <td width=167>senegrom<br>abfipes<br>commonnickname</td>
+    <td width=92>174</td>
+    <td width=117>~9.907s</td>
   </tr>
   <tr>
     <td width=190>✍🏻⚡<a href="Solutions/38: Seek and Destroy 3/swtc.7bh">Swtc</a></td>
@@ -991,9 +1033,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/39: Printing Etiquette 1/Speed.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>115</td>
-    <td width=117>35.52s</td>
+    <td width=167>senegrom</td>
+    <td width=92>143</td>
+    <td width=117>27.92s</td>
   </tr>
   <tr>
     <td width=190>🥇🥇<a href="Solutions/39: Printing Etiquette 1/Swcs.7bh">Both Challenges</a></td>
@@ -1028,9 +1070,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/40: Printing Etiquette 2/fast.7bh">Time</a></td>
-    <td width=167>commonnickname<br>senegrom</td>
-    <td width=92>126</td>
-    <td width=117>36.672s</td>
+    <td width=167>senegrom</td>
+    <td width=92>174</td>
+    <td width=117>28.896s</td>
   </tr>
   <tr>
     <td width=190>✍🏻⚡<a href="Solutions/40: Printing Etiquette 2/swtc.7bh">Swtc</a></td>
@@ -1059,8 +1101,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/41: Image Decrypter/6s.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>44</td>
+    <td width=167>commonnickname<br>senegrom</td>
+    <td width=92>42</td>
     <td width=117>6.96s</td>
   </tr>
   <tr>
@@ -1081,6 +1123,18 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <td width=167>commonnickname</td>
     <td width=92>9</td>
     <td width=117>~959.5s</td>
+  </tr>
+  <tr>
+    <td width=190>⚡<a href="Solutions/42: Important Email Organization/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>194</td>
+    <td width=117>~64.411s</td>
+  </tr>
+  <tr>
+    <td width=190>⚡<a href="Solutions/42: Important Email Organization/speed-50-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>198</td>
+    <td width=117>~63.418s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/42: Important Email Organization/size.7bh">Size</a></td>
@@ -1121,8 +1175,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/43: Multiplication Table/speed.7bh">Time</a></td>
-    <td width=167>motlin</td>
-    <td width=92>225</td>
+    <td width=167>motlin<br>senegrom</td>
+    <td width=92>208</td>
     <td width=117>20.832s</td>
   </tr>
   <tr>
@@ -1247,9 +1301,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/50: Cubical Communication/cube.7bh">Size 📋</a></td>
-    <td width=167>abfipes</td>
+    <td width=167>abfipes<br>senegrom</td>
     <td width=92>5</td>
-    <td width=117>174.16s</td>
+    <td width=117>70.16s</td>
   </tr>
   <tr>
     <td width=190>⚡✍🏻<a href="Solutions/50: Cubical Communication/twsc-paste.7bh">Twcs 📋</a></td>
@@ -1309,15 +1363,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/52: The Mode Code/the.7bh">Size</a></td>
-    <td width=167>dmr</td>
+    <td width=167>dmr<br>senegrom</td>
     <td width=92>15</td>
-    <td width=117>~281s</td>
+    <td width=117>~239.033s</td>
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/52: The Mode Code/speed.7bh">Time</a></td>
-    <td width=167>senegrom<br>commonnickname</td>
-    <td width=92>222</td>
-    <td width=117>~29.828s</td>
+    <td width=167>senegrom</td>
+    <td width=92>218</td>
+    <td width=117>~22.884s</td>
   </tr>
   <tr>
     <td width=190>🥇🥇<a href="Solutions/52: The Mode Code/code.7bh">Both Challenges</a></td>
@@ -1333,6 +1387,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th></th> <th>Author(s)</th> <th>Size [16]</th> <th>Time [80s]</th>
   </tr>
   <tr>
+    <td width=190>⚡<a href="Solutions/53: 100 Cubes on the Floor/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>167</td>
+    <td width=117>23.984s</td>
+  </tr>
+  <tr>
     <td width=190>✍🏻<a href="Solutions/53: 100 Cubes on the Floor/note.7bh">Size +50%🍀</a></td>
     <td width=167>nezhi<br>SDP_Ragequit</td>
     <td width=92>7</td>
@@ -1340,9 +1400,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/53: 100 Cubes on the Floor/53.7bh">Size</a></td>
-    <td width=167>Mrdoogey</td>
+    <td width=167>Mrdoogey<br>senegrom</td>
     <td width=92>8</td>
-    <td width=117>509.696s</td>
+    <td width=117>459.008s</td>
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/53: 100 Cubes on the Floor/n05.7bh">Time</a></td>
@@ -1364,10 +1424,16 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th></th> <th>Author(s)</th> <th>Size [26]</th> <th>Time [90s]</th>
   </tr>
   <tr>
+    <td width=190>⚡<a href="Solutions/54: Terrain Leveler/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>201</td>
+    <td width=117>~27.837s</td>
+  </tr>
+  <tr>
     <td width=190>⚡<a href="Solutions/54: Terrain Leveler/53.7bh">Time +50%🍀</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>37</td>
-    <td width=117>~24.5s</td>
+    <td width=167>senegrom<br>commonnickname</td>
+    <td width=92>69</td>
+    <td width=117>~22.17s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/54: Terrain Leveler/size.7bh">Size</a></td>
@@ -1402,9 +1468,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/55: Data Flowers/size2.7bh">Size 📋</a></td>
-    <td width=167>n05ucc4u</td>
+    <td width=167>n05ucc4u<br>senegrom</td>
     <td width=92>7</td>
-    <td width=117>159.28s</td>
+    <td width=117>144.992s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/55: Data Flowers/size.7bh">Size</a></td>
@@ -1424,6 +1490,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
 <table>
   <tr>
     <th></th> <th>Author(s)</th> <th>Size [8]</th> <th>Time [14s]</th>
+  </tr>
+  <tr>
+    <td width=190>⚡<a href="Solutions/56: Local Maximums/speed-50.7bh">Time +50%🍀</a></td>
+    <td width=167>senegrom<br>commonnickname<br>motlin</td>
+    <td width=92>88</td>
+    <td width=117>~11.909s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/56: Local Maximums/first.7bh">Size</a></td>
@@ -1451,15 +1523,21 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th></th> <th>Author(s)</th> <th>Size [16]</th> <th>Time [100s]</th>
   </tr>
   <tr>
+    <td width=190>✍🏻<a href="Solutions/57: Neighborly Sweeper/size-50.7bh">Size +50%🍀</a></td>
+    <td width=167>senegrom<br>danrudmin<br>dmr<br>abfipes</td>
+    <td width=92>8</td>
+    <td width=117>~724.628s</td>
+  </tr>
+  <tr>
     <td width=190>✍🏻<a href="Solutions/57: Neighborly Sweeper/size.7bh">Size</a></td>
-    <td width=167>dmr</td>
+    <td width=167>dmr<br>senegrom</td>
     <td width=92>9</td>
-    <td width=117>~588.5s</td>
+    <td width=117>~197.388s</td>
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/57: Neighborly Sweeper/speed.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>223</td>
+    <td width=167>commonnickname<br>senegrom</td>
+    <td width=92>192</td>
     <td width=117>12.848s</td>
   </tr>
   <tr>
@@ -1538,6 +1616,18 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th></th> <th>Author(s)</th> <th>Size [12]</th> <th>Time [200s]</th>
   </tr>
   <tr>
+    <td width=190>⚡<a href="Solutions/60: Understaffed Sorting/speed-50-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>200</td>
+    <td width=117>~37.979s</td>
+  </tr>
+  <tr>
+    <td width=190>⚡<a href="Solutions/60: Understaffed Sorting/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>203</td>
+    <td width=117>~40.823s</td>
+  </tr>
+  <tr>
     <td width=190>✍🏻<a href="Solutions/60: Understaffed Sorting/size.7bh">Size</a></td>
     <td width=167>dmr</td>
     <td width=92>9</td>
@@ -1576,9 +1666,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/61: Lazy Pathways/speed.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>231</td>
-    <td width=117>15.904s</td>
+    <td width=167>senegrom</td>
+    <td width=92>220</td>
+    <td width=117>14.976s</td>
   </tr>
   <tr>
     <td width=190>🥇🥇<a href="Solutions/61: Lazy Pathways/2+2.7bh">Both Challenges</a></td>
@@ -1595,9 +1685,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/62: The Sorting Floor/bogosort.7bh">Size +50%🍀</a></td>
-    <td width=167>dmr</td>
+    <td width=167>dmr<br>senegrom</td>
     <td width=92>10</td>
-    <td width=117>~778.5s</td>
+    <td width=117>~699.718s</td>
+  </tr>
+  <tr>
+    <td width=190>⚡<a href="Solutions/62: The Sorting Floor/speed-50.7bh">Time +50%🍀</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>198</td>
+    <td width=117>~7.849s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/62: The Sorting Floor/floor.7bh">Size</a></td>
@@ -1607,9 +1703,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/62: The Sorting Floor/ceil.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>216</td>
-    <td width=117>~10.5s</td>
+    <td width=167>senegrom</td>
+    <td width=92>191</td>
+    <td width=117>~8.315s</td>
   </tr>
   <tr>
     <td width=190>🥇🥇<a href="Solutions/62: The Sorting Floor/6767.7bh">Both Challenges</a></td>
@@ -1626,9 +1722,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/63: Defrag Disordered/one.7bh">Size 📋</a></td>
-    <td width=167>commonnickname<br>dmr</td>
-    <td width=92>10</td>
-    <td width=117>110s</td>
+    <td width=167>senegrom<br>commonnickname<br>dmr</td>
+    <td width=92>9</td>
+    <td width=117>149.232s</td>
   </tr>
   <tr>
     <td width=190>✍🏻⚡<a href="Solutions/63: Defrag Disordered/swtc-paste.7bh">Swtc 📋</a></td>
@@ -1644,8 +1740,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/63: Defrag Disordered/fast.7bh">Time</a></td>
-    <td width=167>n05ucc4u<br>commonnickname</td>
-    <td width=92>56</td>
+    <td width=167>n05ucc4u<br>commonnickname<br>senegrom</td>
+    <td width=92>53</td>
     <td width=117>5.968s</td>
   </tr>
   <tr>
@@ -1681,8 +1777,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/64: Binary Counter/100.7bh">Time</a></td>
-    <td width=167>commonnickname</td>
-    <td width=92>98</td>
+    <td width=167>commonnickname<br>senegrom</td>
+    <td width=92>92</td>
     <td width=117>8.976s</td>
   </tr>
   <tr>
@@ -1700,9 +1796,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/65: Defrag Ordered/size.7bh">Size</a></td>
-    <td width=167>dmr</td>
+    <td width=167>dmr<br>senegrom</td>
     <td width=92>14</td>
-    <td width=117>369.12s</td>
+    <td width=117>~281.825s</td>
   </tr>
   <tr>
     <td width=190>⚡<a href="Solutions/65: Defrag Ordered/speed.7bh">Time</a></td>
@@ -1728,6 +1824,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <td width=167>motlin</td>
     <td width=92>19</td>
     <td width=117>116.016s</td>
+  </tr>
+  <tr>
+    <td width=190>⚡<a href="Solutions/66: Decimal Counter/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom<br>commonnickname</td>
+    <td width=92>230</td>
+    <td width=117>23.888s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/66: Decimal Counter/size.7bh">Size</a></td>
@@ -1759,6 +1861,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
 <table>
   <tr>
     <th></th> <th>Author(s)</th> <th>Size [25]</th> <th>Time [250s]</th>
+  </tr>
+  <tr>
+    <td width=190>⚡<a href="Solutions/67: Decimal Doubler/speed-paste.7bh">Time 📋</a></td>
+    <td width=167>senegrom</td>
+    <td width=92>222</td>
+    <td width=117>36.784s</td>
   </tr>
   <tr>
     <td width=190>✍🏻<a href="Solutions/67: Decimal Doubler/size.7bh">Size</a></td>
@@ -1824,48 +1932,52 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
     <th>Author</th> <th>Solutions</th>
   </tr>
   <tr>
-      <td>motlin</td>
-      <td>42</td>
+      <td>senegrom</td>
+      <td>51</td>
   </tr>
   <tr>
-      <td>commonnickname</td>
-      <td>41</td>
+      <td>motlin</td>
+      <td>43</td>
   </tr>
   <tr>
       <td>n05ucc4u</td>
+      <td>38</td>
+  </tr>
+  <tr>
+      <td>commonnickname</td>
       <td>37</td>
   </tr>
   <tr>
       <td>hingston</td>
-      <td>23</td>
+      <td>24</td>
   </tr>
   <tr>
       <td>martinez8859</td>
-      <td>21</td>
+      <td>20</td>
   </tr>
   <tr>
       <td>dmr</td>
-      <td>17</td>
+      <td>18</td>
+  </tr>
+  <tr>
+      <td>main-gi</td>
+      <td>10</td>
   </tr>
   <tr>
       <td>landfillbaby</td>
       <td>9</td>
   </tr>
   <tr>
-      <td>main-gi</td>
-      <td>9</td>
-  </tr>
-  <tr>
-      <td>senegrom</td>
-      <td>9</td>
-  </tr>
-  <tr>
       <td>AlexMBrennan</td>
-      <td>5</td>
+      <td>6</td>
   </tr>
   <tr>
       <td>eiTTio</td>
       <td>3</td>
+  </tr>
+  <tr>
+      <td>$uppenbaer</td>
+      <td>2</td>
   </tr>
   <tr>
       <td>aqueous68</td>
@@ -1896,10 +2008,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
       <td>2</td>
   </tr>
   <tr>
-      <td>$uppenbaer</td>
-      <td>1</td>
-  </tr>
-  <tr>
       <td>6e.61.64.6e.65.72.42</td>
       <td>1</td>
   </tr>
@@ -1909,6 +2017,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how sizes and speeds are measured, ho
   </tr>
   <tr>
       <td>blue-raspberry-consulting</td>
+      <td>1</td>
+  </tr>
+  <tr>
+      <td>danrudmin</td>
       <td>1</td>
   </tr>
   <tr>

@@ -1,153 +1,213 @@
 -- 7 Billion Humans (2235) --
 -- 21: Big Data --
--- author: commonnickname
--- contributor: abfipes
--- times: 19.975 19.542 18.721 16.948 19.725 18.950 18.128 19.251 19.695 21.990 17.489 18.419 22.035 20.129 19.624 17.271 16.420 17.573 19.940 19.358 17.397 20.182 21.030 19.143 20.506 23.075 18.328 20.399 19.759 19.892
+-- author: senegrom
+-- success: 1000/1000
+-- times: 17.926 17.756 18.74 17.448 16.822 17.131 19.007 17.25 17.878 19.283 19.55 17.672 16.754 16.362 19.562 17.932 18.184 17.908 17.85 18.051 17.475 18.663 18.463 15.884 17.975 17.067 16.445 19.7 17.177 17.421 17.389 19.489 17.796 18.145 18.538 18.053 19.506 18.265 19.877 18.706
 
 step s
 takefrom s
 if myitem == datacube:
-	comment 0
-	if myitem >= 50:
-		jump a
+	if myitem < 50:
+		step w
+		giveto s
+	else:
+		step n
+		drop
+		step sw
 	endif
-	step n
-	step n
-	step n
-	step e
-	drop
-	step s
-	step s
-	step s
-	takefrom sw
-	if myitem >= 50:
-		a:
-		jump b
+	if ne == worker and
+	 ne == datacube:
+		if e != worker and
+		 ne == worker and
+		 ne == datacube:
+			jump a
+		endif
+		takefrom s
+		step e
+		if myitem < 50:
+			step w
+			giveto s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			step s
+			if e != worker and
+			 ne == worker and
+			 ne == datacube:
+				a:
+				g:
+				j:
+				k:
+				pickup ne
+				if myitem == datacube:
+					end
+				endif
+				step s
+				jump b
+			endif
+			o:
+			takefrom se
+			jump d
+		endif
+		step n
+		step n
+		if s == datacube or
+		 s == worker:
+			end
+		endif
+		step s
+		jump f
 	endif
-	step w
-	drop
 	takefrom se
-	if myitem >= 50:
-		b:
-		jump c
+	if myitem < 50:
+		step w
+		giveto s
+		takefrom se
+		if myitem < 50:
+			step w
+			giveto s
+			if e >= 50 and
+			 ne == worker and
+			 ne == datacube:
+				jump g
+			endif
+			jump h
+		endif
 	endif
-	step w
-	giveto s
-	step e
-	takefrom s
-	if myitem >= 50:
-		c:
-		jump d
-	endif
-	jump e
+	jump i
 endif
 step se
 takefrom sw
 if myitem == datacube:
-	comment 1
-	if myitem >= 50:
-		d:
-		jump f
+	if myitem < 50:
+		step nw
+		if e >= 50 and
+		 ne == worker and
+		 ne == datacube:
+			jump j
+		endif
+		drop
+		step s
+		takefrom se
+		if myitem < 50:
+			step ne
+			drop
+			if sw != worker or
+			 sw >= 50 and
+			 w == worker and
+			 w == datacube:
+				pickup w
+				if myitem == datacube:
+					end
+				endif
+			endif
+			step s
+			m:
+			q:
+			r:
+			u:
+			takefrom sw
+			d:
+			l:
+			if myitem < 50:
+				step w
+				giveto s
+				if e != worker or
+				 e >= 50 and
+				 ne == worker and
+				 ne == datacube:
+					jump k
+				endif
+				h:
+				step e
+				b:
+				takefrom s
+				jump l
+			endif
+		endif
+		step n
+		step n
+		end
 	endif
+	i:
+	p:
+	t:
+	v:
 	step n
-	step n
+	if c == datacube or
+	 n == worker:
+		step n
+		end
+	endif
+	f:
+	drop
 	step e
-	drop
 	step s
-	step s
-	takefrom sw
-	if myitem >= 50:
-		f:
-		jump g
+	if nw == worker and
+	 nw == datacube:
+		jump m
 	endif
-	step nw
-	drop
-	step s
-	takefrom se
-	e:
-	jump h
+	takefrom sw
+	if myitem < 50:
+		step w
+		drop
+		step s
+		step s
+		jump o
+	endif
+	jump p
 endif
 step s
 if sw == printer:
-	comment 2
 	takefrom sw
-	if myitem >= 50:
-		g:
-		jump i
+	if myitem < 50:
+		step se
+		step s
+		drop
+		step n
+		step n
+		if nw == worker and
+		 nw == datacube:
+			jump q
+		endif
+		takefrom sw
+		if myitem < 50:
+			step e
+			step sw
+			if myitem < 50:
+			endif
+			drop
+			jump r
+		endif
 	endif
-	step n
-	step e
-	drop
-	step s
-	takefrom sw
-	if myitem >= 50:
-		i:
-		jump j
-	endif
-	step n
+	jump t
+endif
+step s
+if myitem < 50:
+endif
+if myitem < 50:
+endif
+if myitem < 50:
+endif
+if myitem < 50:
+endif
+if myitem < 50:
+endif
+if myitem < 50:
+endif
+takefrom sw
+if myitem < 50:
 	step se
 	drop
-	takefrom sw
-	h:
-	jump k
+	step n
+	jump u
 endif
-comment 3
-step s
-takefrom sw
-if myitem >= 50:
-	j:
-	jump l
-endif
-step se
-drop
-step n
-takefrom sw
-comment 4
-if myitem >= 50:
-	l:
-	jump m
-endif
-step w
-giveto s
-step e
-takefrom s
-k:
-n:
-if myitem >= 50:
-	m:
-	jump o
-endif
-step w
-giveto s
-step e
-takefrom s
-jump n
-o:
-step n
-step n
-step n
-step n
-step n
-
-
-DEFINE COMMENT 0
-eJzjYgCCFAa3hiwGq4ZyBimGRgYIaAdjroYWBpuGBoZ/DKNgFIyCYQkAbnQHwQ;
-
-DEFINE COMMENT 1
-eJwTZgCCQgY7hhYGNYZOIO5h0GvoZbAC4gAgP6uhgWFCQwnDjoZihn0N+QynGvIYLjTkMFwB4hsNHQwP
-GKYyPGLYBMSbGZ4wjIJRMAqGHAAAjn4Y3w;
-
-DEFINE COMMENT 2
-eJyTYGBgaMhk0GsoYJBpqGHgamgG4lYGnoYOBjGGLgaNhk4GG4Z2Bj+GFoaIhnqGpIYKhjyGCoaihkog
-rmIoAKovAMqXNHQx1ABxW0M7w4yGFoYlQDVHGnIYrjGMglEwCgY1AABefBx1;
-
-DEFINE COMMENT 3
-eJzjY2BgaChkkGkoYNBoyGSIY0hjaGHIYGhjyGJoashnqGuoYqhiaGZoYmhlaGtoZZgBpNcA6S8Mo2AU
-jIJhAQAnEg/3;
-
-DEFINE COMMENT 4
-eJztjz9LwmEUhZ8PYBjiECEl0dDUFE0NIiHkpJDiYBARlRLmEoQ03C3/9UN+U5hEFEKTHyAjpM0ltHJx
-8qN03j5GeOCB+77ce+65e4AFCYsIC8RF0QKUCFBX7RGkZStiFc+i3Ikn1T0xJcoMN59mTezYPr54tIx6
-sjxYnrad0qZAh3PhlCHJIQlOiFtJ+5xSLHNAiDNCVlCWC1HW+5LFP/8bOqJCjRwNYjS175Z189igxRb3
-HNkzPl1l77LLi9K7uVeW6LNtb2R51y3ur0+YoeY/2eRbvRN5TjjmRzd/ccVYjLi2IVU+5D4Qc831j/UL
-h99G8g;
+jump v
